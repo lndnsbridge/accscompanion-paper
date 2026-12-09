@@ -1,0 +1,15 @@
+name: ACCSCompanion
+version: '${version}'
+main: net.accs.resourcepack.paper.ResourcePackPaper
+api-version: '1.21'
+description: ACCS Companion resource pack compatibility and recovery.
+commands:
+  resourcepack:
+    description: View ACCS resource pack status and recovery options.
+    usage: /resourcepack <verify|delivery|status>
+    permission: accs.resourcepack.use
+permissions:
+  accs.resourcepack.use:
+    default: true
+  accs.resourcepack.admin:
+    default: op

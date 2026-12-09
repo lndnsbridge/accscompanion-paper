@@ -1,0 +1,11 @@
+resource-pack:
+  required-version: "1.0.0"
+  download-url: ""
+  download-sha1: ""
+verification:
+  timeout-ms: 5000
+  max-retries: 1
+velocity:
+  # Set the same random value (32+ characters) in the trusted Velocity proxy configuration.
+  # Leave blank to disable backend status reporting.
+  shared-secret: ""
