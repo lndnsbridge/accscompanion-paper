@@ -1,4 +1,6 @@
 resource-pack:
+  # Public HTTPS properties manifest published by the Companion resource pack service.
+  manifest-url: ""
   required-version: "1.0.0"
   download-url: ""
   download-sha1: ""
